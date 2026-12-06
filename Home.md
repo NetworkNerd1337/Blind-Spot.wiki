@@ -1,7 +1,7 @@
 # Blind Spot
 
-A learning lab for teaching observability — metrics,
-logs, and traces — by running a real stack on your
+A learning lab for teaching observability (metrics,
+logs, and traces) by running a real stack on your
 laptop, breaking a real app on purpose, and finding
 the break with evidence instead of guesses.
 
@@ -14,8 +14,8 @@ the break with evidence instead of guesses.
 
 | If you… | Start here |
 | --- | --- |
-| Have never run an observability stack | [Lab 00 — Setup](Lab-00-Setup), then go in order |
-| Can query Prometheus but have never traced a request | [Lab 05 — Traces](Lab-05-Traces) |
+| Have never run an observability stack | [Lab 00: Setup](Lab-00-Setup), then go in order |
+| Can query Prometheus but have never traced a request | [Lab 05: Traces](Lab-05-Traces) |
 | Want to see the whole stack at once | [The Reference Network](The-Reference-Network) |
 | Are stuck on something | [Troubleshooting](Troubleshooting) |
 | Want the terms defined | [Glossary](Glossary) |
@@ -31,13 +31,13 @@ the break with evidence instead of guesses.
 | 04 | [Alerts](Lab-04-Alerts) | Fire a real alert, watch it reach the pager, silence it |
 | 05 | [Traces](Lab-05-Traces) | Follow a request across three services, find the slow span |
 | 06 | [SLOs & Error Budgets](Lab-06-SLOs-and-Error-Budgets) | Turn a promise into a number and a burn-rate alert |
-| Capstone | [Everything's Green, Users Are Angry](Capstone) | Four faults at once — diagnose, fix, prove, write it up |
+| Capstone | [Everything's Green, Users Are Angry](Capstone) | Four faults at once: diagnose, fix, prove, write it up |
 
 ## The reference stack
 
 One Docker Compose stack for the whole series: the
-Grafana LGTM stack — Grafana, Prometheus, Loki, Tempo,
-the OpenTelemetry Collector, Alertmanager — plus
+Grafana LGTM stack (Grafana, Prometheus, Loki, Tempo,
+the OpenTelemetry Collector, Alertmanager) plus
 ParcelPost, a three-service parcel-tracking demo app
 that emits metrics, logs, and traces, and breaks on
 purpose.
@@ -46,19 +46,32 @@ purpose.
 
 | Item | State |
 | --- | --- |
-| Labs | 8 (00–06 + capstone) |
+| Labs | 8 (00 to 06 + capstone) |
 | Reference stack | Grafana 13 + Prometheus 3.16 + Loki 3.7 + Tempo 3.1, Docker Compose |
-| Cost | $0 — everything runs on your laptop |
+| Cost | $0, everything runs on your laptop |
 | License | Apache 2.0 |
 
 ## Where this wiki comes from
 
-These pages live in the repository under `docs/wiki/` and are published here automatically on every push to `main`. To change a page, edit the file in the repo and open a pull request — never edit pages directly in the wiki editor, because the next publish overwrites them.
+These pages live in the repository under `docs/wiki/` and are published here automatically on every push to `main`. To change a page, edit the file in the repo and open a pull request, never edit pages directly in the wiki editor, because the next publish overwrites them.
 
 See [Maintaining This Wiki](Maintaining-This-Wiki).
 
 ## Why this is free and not for sale
 
 The whole series is $0 and runs on a laptop. Grafana, Prometheus, Loki, Tempo, and OpenTelemetry are free, and there is nothing to buy. The labs are here to teach, not to sell.
+
+## The series
+
+This is one of six labs in the Infrastructure Fundamentals Series. Same formula every time: one thing, built up lab by lab, on your laptop, for $0. Pick any of them, start at Lab 00, and go in order inside that repo. You don't need to have done the others first.
+
+- [Permission Denied](https://github.com/NetworkNerd1337/Permission-Denied): Linux fundamentals on a real Ubuntu VM
+- [It's Always DNS](https://github.com/NetworkNerd1337/Its-Always-DNS): DNS and networking with BIND and Unbound
+- **Blind Spot** (this repo): observability with Prometheus, Grafana, Loki and Tempo
+- [SELECT \* FROM Chaos](https://github.com/NetworkNerd1337/Select-Star-From-Chaos): databases and SQL, with PostgreSQL in Docker
+- [Merge Conflict](https://github.com/NetworkNerd1337/Merge-Conflict): Git and GitHub, untangling a real repo
+- [Works On My Machine](https://github.com/NetworkNerd1337/Works-On-My-Machine): self hosting with Docker Compose
+
+More series live on the [Learning Labs](https://ryanthomashuff.com/learning-labs/) page.
 
 Next: [The Reference Network](The-Reference-Network)

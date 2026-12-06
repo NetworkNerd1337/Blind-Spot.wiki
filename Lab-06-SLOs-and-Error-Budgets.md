@@ -1,4 +1,4 @@
-# Lab 06 — SLOs & Error Budgets
+# Lab 06: SLOs & Error Budgets
 
 Stop alerting on thresholds you made up, and start
 alerting on the promise you made.
@@ -13,8 +13,8 @@ alerting on the promise you made.
   kept. 0.5% over 30 days is about 3 hours 36 minutes
   of badness per month. When it is gone, the policy is
   to stop shipping features and fix reliability.
-- **Burn-rate alerts:** fast burn (14.4x — page) and
-  slow burn (2x — ticket) do different jobs. One
+- **Burn-rate alerts:** fast burn (14.4x (page) and
+  slow burn (2x) ticket) do different jobs. One
   catches the cliff, the other catches the slow leak.
 - **Windows are compressed for the lab:** 5m/30m
   instead of the production 1h/6h. The math is

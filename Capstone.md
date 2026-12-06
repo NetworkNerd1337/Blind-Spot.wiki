@@ -1,4 +1,4 @@
-# Capstone — Everything's Green, Users Are Angry
+# Capstone: Everything's Green, Users Are Angry
 
 A Tuesday morning. Support is filling up: parcels are
 slow to create, some labels come back wrong, the site
@@ -10,12 +10,12 @@ each one is visible in exactly one place.
 
 ## The faults
 
-1. **Labels takes 2 seconds per request** — visible
+1. **Labels takes 2 seconds per request**: visible
    in traces and latency.
-2. **The labels printer is jammed** — ERROR logs only,
+2. **The labels printer is jammed**: ERROR logs only,
    still 200s. No metric moves.
-3. **Web burns a whole CPU core** — saturation.
-4. **Half of web requests fail** — and the alert that
+3. **Web burns a whole CPU core**: saturation.
+4. **Half of web requests fail**: and the alert that
    should page you has been quietly neutered.
 
 ## The flow
@@ -31,7 +31,7 @@ bash labs/capstone/verify.sh    # should pass, four checks
 
 Then write the incident report
 (`labs/capstone/incident-report-template.md`) from the
-evidence you collected — not from memory. The last
+evidence you collected, not from memory. The last
 question in it is the point of the whole series: what
 would have caught each fault sooner?
 

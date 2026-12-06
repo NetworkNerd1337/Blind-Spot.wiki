@@ -3,7 +3,7 @@
 ## Source of truth
 
 The wiki pages live in this repository under
-`docs/wiki/`. The GitHub wiki is a mirror — the
+`docs/wiki/`. The GitHub wiki is a mirror; the
 `Publish Wiki` workflow copies the files there on
 every push to `main`.
 

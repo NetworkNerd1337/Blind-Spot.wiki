@@ -2,7 +2,7 @@
 
 ## The stack will not start
 
-- `docker compose ps` — which container is not
+- `docker compose ps`: which container is not
   running? `docker compose logs <service>` is the
   next thing to read.
 - **A port is already in use.** Something else owns
@@ -48,7 +48,7 @@
 ## An alert will not fire
 
 - **The condition is not true.** Check the query on
-  Status → Rules — Prometheus shows the current value.
+  Status → Rules. Prometheus shows the current value.
 - **It is pending, not firing.** The `for:` duration
   has not elapsed yet. Wait it out.
 - **The threshold was changed.** The capstone does
@@ -70,7 +70,7 @@
   Alertmanager sent it. Check Prometheus Status →
   Rules first.
 - **Alertmanager cannot reach the pager.** The webhook
-  URL is `http://pager:8081/alerts` — inside the
+  URL is `http://pager:8081/alerts`, inside the
   compose network. `docker compose logs alertmanager`
   shows delivery errors.
 
@@ -82,8 +82,8 @@ docker compose up -d --build
 bash tools/check-env.sh
 ```
 
-That throws away all data — metrics, logs, traces,
-dashboards you built by hand — and starts clean. The
+That throws away all data (metrics, logs, traces,
+dashboards you built by hand) and starts clean. The
 repo files are never touched.
 
 Next: [Contributing](Contributing)

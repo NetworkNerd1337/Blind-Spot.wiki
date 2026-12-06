@@ -1,6 +1,6 @@
-# Lab 04 — Alerts
+# Lab 04: Alerts
 
-Make the stack tell you when something is wrong — for
+Make the stack tell you when something is wrong, for
 real, not as a theory.
 
 ## The ideas
@@ -12,12 +12,12 @@ real, not as a theory.
   flapping graph.** A one-second blip should not wake
   anyone.
 - **A silence is not a fix.** It is a promise that
-  someone is handling it — and it expires.
+  someone is handling it, and it expires.
 - **The dead-man's switch.** Rules that need traffic
   cannot fire when traffic stops. `absent()` catches
   the service that goes completely quiet.
 - **Would you get woken for it?** If the answer is no,
-  it is not a page — it is a ticket, or a dashboard
+  it is not a page; it is a ticket, or a dashboard
   panel, or nothing.
 
 ## The flow
@@ -33,4 +33,4 @@ pager, silences it, fixes the cause, and adds the
 Full steps and the checklist are in
 [labs/04-alerts/README.md](https://github.com/NetworkNerd1337/Blind-Spot/blob/main/labs/04-alerts/README.md).
 
-Next: [Lab 05 — Traces](Lab-05-Traces)
+Next: [Lab 05: Traces](Lab-05-Traces)

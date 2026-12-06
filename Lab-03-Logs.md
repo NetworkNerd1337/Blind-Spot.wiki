@@ -1,4 +1,4 @@
-# Lab 03 — Logs
+# Lab 03: Logs
 
 Learn to read logs the way Loki wants them read: pick
 a stream by its labels, then search the text.
@@ -29,7 +29,7 @@ a stream by its labels, then search the text.
 {service_name="parcelpost-labels"} | json | level="ERROR"
 ```
 
-The ERROR query is empty while the app is healthy —
+The ERROR query is empty while the app is healthy,
 and full of `label.printer_jammed` lines while the
 degraded fault is on. That fault is the lesson: a
 service can log errors and still return 200s, and no
@@ -38,4 +38,4 @@ metric will ever show you that.
 Full steps and the checklist are in
 [labs/03-logs/README.md](https://github.com/NetworkNerd1337/Blind-Spot/blob/main/labs/03-logs/README.md).
 
-Next: [Lab 04 — Alerts](Lab-04-Alerts)
+Next: [Lab 04: Alerts](Lab-04-Alerts)

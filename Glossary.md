@@ -10,7 +10,7 @@ about two days. See Lab 06.
 
 **Cardinality.** The number of distinct label-value
 combinations a metric or log stream has. High
-cardinality is how a metrics bill — or a laptop —
+cardinality is how a metrics bill, or a laptop,
 dies. See Lab 03 and Lab 06.
 
 **Counter.** A metric that only goes up. Graph its
@@ -28,7 +28,7 @@ See Lab 05.
 directly. See Lab 01.
 
 **Golden signals.** Latency, traffic, errors,
-saturation — the four things a dashboard must show.
+saturation, the four things a dashboard must show.
 See Lab 02.
 
 **Histogram.** A metric that counts observations inside
@@ -41,7 +41,7 @@ low-cardinality. See Lab 01 and Lab 03.
 **LogQL.** Loki's query language: labels in braces to
 pick streams, then filters on the text. See Lab 03.
 
-**OTLP.** OpenTelemetry Protocol — the wire format the
+**OTLP.** OpenTelemetry Protocol, the wire format the
 apps and the collector use for traces and logs.
 
 **PromQL.** Prometheus's query language. See Lab 01.
@@ -49,7 +49,7 @@ apps and the collector use for traces and logs.
 **Recording rule.** A PromQL query Prometheus evaluates
 on a schedule and stores as a new metric. See Lab 06.
 
-**RED.** Rate, Errors, Duration — the golden signals
+**RED.** Rate, Errors, Duration; the golden signals
 for request-driven services. See Lab 02.
 
 **Silence.** An Alertmanager mute for an alert, with

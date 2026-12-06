@@ -11,7 +11,7 @@ ideas do not get lost.
   instrumentation story changes with it.
 - **Log-based metrics in Loki.** Derive a metric from
   log lines (error counts by service) and alert on it
-  — the bridge between Lab 03 and Lab 04.
+  the bridge between Lab 03 and Lab 04.
 - **Grafana OnCall / incident workflow.** The pager is
   a webhook receiver; a real on-call rotation is the
   next step up.
@@ -27,13 +27,12 @@ ideas do not get lost.
   the stack for a day and use the real 1h/6h windows.
 - **Black-box probing.** A prober that checks the app
   from the outside (the way users see it) and an
-  alert on probe failure — the missing complement to
+  alert on probe failure; the missing complement to
   all the white-box telemetry in this series.
 
 ## Deliberately not on the roadmap
 
-- **Kubernetes.** The CrashLoopBackOff series owns
-  Kubernetes. This series stays on Compose so the
+- **Kubernetes.** Out of scope here. This series stays on Compose so the
   focus stays on observability.
 - **A paid SaaS backend.** The series is $0 and
   self-hosted by design.

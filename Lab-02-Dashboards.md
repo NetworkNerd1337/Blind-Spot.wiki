@@ -1,8 +1,8 @@
-# Lab 02 — Dashboards
+# Lab 02: Dashboards
 
 Build the dashboard you will actually look at during
-an incident: the golden signals for ParcelPost — rate,
-errors, duration — plus the saturation signals that
+an incident: the golden signals for ParcelPost, rate,
+errors, duration, plus the saturation signals that
 tell you why.
 
 ## The ideas
@@ -19,18 +19,18 @@ tell you why.
 - **Variables** make panels reusable: one `$job`
   dropdown instead of an edit per panel.
 - A dashboard and an alert that disagree about what
-  "bad" means is worse than no dashboard at all — the
+  "bad" means is worse than no dashboard at all; the
   error-rate panel's red line is 10%, the same number
   Lab 04's alert uses.
 
 ## The six panels
 
 Request rate, error rate, latency p50/p95/p99,
-requests in flight, process CPU, node memory used —
+requests in flight, process CPU, node memory used,
 all from the PromQL in Lab 01, with `$job` in place
 of a hardcoded service name.
 
 Full steps and the checklist are in
 [labs/02-dashboards/README.md](https://github.com/NetworkNerd1337/Blind-Spot/blob/main/labs/02-dashboards/README.md).
 
-Next: [Lab 03 — Logs](Lab-03-Logs)
+Next: [Lab 03: Logs](Lab-03-Logs)
