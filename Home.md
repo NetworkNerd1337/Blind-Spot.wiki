@@ -61,6 +61,14 @@ See [Maintaining This Wiki](Maintaining-This-Wiki).
 
 The whole series is $0 and runs on a laptop. Grafana, Prometheus, Loki, Tempo, and OpenTelemetry are free, and there is nothing to buy. The labs are here to teach, not to sell.
 
+## Answers
+
+**Spoiler warning.** `labs/capstone/fix-it.sh` clears all four capstone faults and restores the alert threshold that `break-it.sh` changed. Reading it names every fault.
+
+Labs 01 to 06 have no answer scripts. Each lab's README walks through its own steps, so reading ahead in a lab can give those away too.
+
+Try each lab on your own first. Using these when you are truly stuck is fine.
+
 ## The series
 
 This is one of six labs in the Infrastructure Fundamentals Series. Same formula every time: one thing, built up lab by lab, on your laptop, for $0. Pick any of them, start at Lab 00, and go in order inside that repo. You don't need to have done the others first.
